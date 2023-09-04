@@ -1,0 +1,1 @@
+Comenzamos la capacitación dicidiendo cuál computador usariamos, debido a que el computador de mi compañero estaba en proceso de instalación de ubuntu decidimos usar el mío, hubo un problema probando ros por lo que un auxiliar me recomendó reinstalarlo. 
