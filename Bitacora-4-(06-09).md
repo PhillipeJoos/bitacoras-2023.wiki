@@ -13,3 +13,7 @@ Quizá los más difícil del desafío fue aprender acerca de los distintos espac
 En un momento se nos acercó un ayudante a verificar si habíamos completado el desafío o si necesitábamos de alguna ayuda, prácticamente ya estaba solucionado el desafío por lo que nos invitó a probar como funcionaba la identificación de patos en DuckieTown. Como era de esperar no funcionaba de manera totalmente certera la identificación por lo que modificamos el tamaño del rectángulo, esto ayudó pero el principal problema es que se detectaban las lineas del camino que son también de color amarillo. Entonces como grupo concluimos que la detección de objetos por color no es la solución óptima para robots así, dado que la cámara esta expuesta a objetos que pueden tener el mismo color lo que lleva a una identificación errónea. Además el ayudante nos indicó que este es uno de los motivos por el cual se usan patos de hule, que tienen un color bien característico y que tiene buen contraste con el fondo, lo que permite una fácil identificación.
 
 Recapitulando en esta capacitación aprendí que es una imagen para un computador y como procesarla para poder identificar distintos objetos en ella mediante una máscara de color. También aprendí acerca de algunos espacios de colores y algunos comandos de Open CV.
+
+<p align="center">
+  <img width="300" height="400" src="https://github.com/PhillipeJoos/bitacoras-2023/assets/142457304/c3fa7dd2-7fa4-403c-ad4c-aec7317c7c3f">
+</p>
