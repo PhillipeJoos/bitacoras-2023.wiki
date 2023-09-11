@@ -2,4 +2,18 @@ La capacitación comenzó con una clase teórica acerca de la visión computacio
 
 Recordando los comandos de ROS que se nos enseño en capacitaciones anteriores, identificamos el tópico al que nos teníamos que suscribir para modificar la imagen que captura la cámara del DuckieBot y publicamos en un tópico nuevo que llamamos "processed". Luego rellenamos todos los parámetros que había que modificar y con un poco de suerte, acertamos el limite inferior y superior del color del pato, por lo que ya habíamos más o menos completado el desafío. El resto de la capacitación fue nosotros jugando con distintas combinaciones de colores y tamaños para que la máscara que identifique al pato fuera más precisa. 
 
-Completamos el desafío sin mayores complicaciones salvo del error que, podíamos identificar relativamente bien el pato pero el rectángulo se dibujaba mal, por lo que 
+Completamos el desafío sin mayores complicaciones salvo del error que, podíamos identificar relativamente bien el pato pero el rectángulo se dibujaba mal. Me puse a revisar la documentación de Open CV y noté que para el ancho y alto del rectángulo sumaban las coordenadas x e y, guardados por "cv2.boundingRect". La siguiente linea de código lo solucionó,
+
+`x,y,w,h = cv2.boundingRect(cnt)`
+
+`cv2.rectangle(image, (x,y), (w,h), (0, 0, 255), 2)`---> `cv2.rectangle(image, (x,y), (x + w,y + h), (0, 0, 255), 2)`
+
+Quizá los más difícil del desafío fue aprender acerca de los distintos espacios de colores, me refiero como identificar un color en especifico con 3 parámetros, como equipo decidimos utilizar HSV dado que la paleta de colores queda totalmente descrita por un cono, por lo que el valor que realmente diferencia un color es el ángulo en la circunferencia que se crea si se deja la altura y radio fijos.
+
+En un momento se nos acercó un ayudante a verificar si habíamos completado el desafío o si necesitábamos de alguna ayuda, prácticamente ya estaba solucionado el desafío por lo que nos invitó a probar como funcionaba la identificación de patos en DuckieTown. Como era de esperar no funcionaba de manera totalmente certera la identificación por lo que modificamos el tamaño del rectángulo, esto ayudó pero el principal problema es que se detectaban las lineas del camino que son también de color amarillo. Entonces como grupo concluimos que la detección de objetos por color no es la solución óptima para robots así, dado que la cámara esta expuesta a objetos que pueden tener el mismo color lo que lleva a una identificación errónea.
+
+
+
+
+
+
