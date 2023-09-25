@@ -39,7 +39,7 @@ if cond_1 or cond_2:
 	self.wheels.vel_left = 0
 	self.wheels.vel_right = 0
 ```	
-Quizá lo más difícil o que complicó los desafíos es la precisión y como se hace la detección del pato, principalmente porque los colores de mi computador son muy poco nítidos por lo que cuesta modificar los parámetros de la máscara, además si se prenden o apagaban las luces también había que cambiar los limites de los colores y cuando queríamos probar el freno automático tuvimos que dar vuelta una colchoneta de camino para que no se detectara el amarillo de la calle. La intuición me dice que debe haber otros métodos que se nos enseñaran luego para una detección mejor, se me ocurre algo por la forma del pato o entrenamiento con IA, no se realemente. 
+Quizá lo más difícil o que complicó los desafíos es la precisión y como se hace la detección del pato, principalmente porque los colores de mi computador son muy poco nítidos por lo que cuesta modificar los parámetros de la máscara, además si se prenden o apagaban las luces también había que cambiar los limites de los colores y cuando queríamos probar el freno automático tuvimos que dar vuelta una colchoneta de camino para que no se detectara el amarillo de la calle. La intuición me dice que debe haber otros métodos que se nos enseñaran luego para una detección mejor, se me ocurre algo por la forma del pato o entrenamiento con IA, no se realmente. 
 
 Recapitulando en este capacitación aprendí acerca de la teoría de la visión 3D de un robot y sus matemáticas, pero realmente no aplicamos mucho de esto, más que en el cálculo de la distancia.
 
