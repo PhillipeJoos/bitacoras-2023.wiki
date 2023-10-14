@@ -1,4 +1,4 @@
-Para esta capacitación la parte parte teórica fue vista la semana anterior, esta trató de Machine Learning, desde qué es y sus aplicaciones hasta los distintos tipos de algoritmos que existen junto a sus ventajas y desventajas. Se introdujo el desafío al final de esta charla pero el tiempo no favoreció, por lo que se dejó para esta semana, este consistía en implementar un nuevo reconocimiento de patos a partir de una base entrenada con Machine Learning para la detección de estos.
+Para esta capacitación la parte parte teórica fue vista la semana anterior, esta trató de Machine Learning, desde qué es y sus aplicaciones hasta los distintos tipos de algoritmos que existen junto a sus ventajas y desventajas. Al final de esta charla se introdujo el desafío pero el tiempo no favoreció, por lo que se dejó para esta semana, este consistía en implementar un nuevo reconocimiento de patos a partir de una base entrenada con Machine Learning para la detección de estos.
 
 La realización de este desafío, a diferencia de los anteriores, fue bastante directa dado que se entregó un template y solo había que cambiar un par de direcciones de los tópicos y ya estaba funcionando. 
 
